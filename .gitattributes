@@ -1,0 +1,9 @@
+# Normalise line endings in text files
+* text=auto
+
+# Keep 3D model and image files byte for byte
+*.fbx binary
+*.obj -text
+*.mtl -text
+*.png binary
+*.gif binary

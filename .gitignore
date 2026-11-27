@@ -1,0 +1,40 @@
+# Unity: only Assets, Packages and ProjectSettings belong in git
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE and generated project files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Builds and crash reports
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+crashlytics-buildid.txt
+sysinfo.txt
+
+# OS files
+.DS_Store
+Thumbs.db
