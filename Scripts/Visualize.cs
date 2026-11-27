@@ -47,8 +47,8 @@ public class Visualize : MonoBehaviour
 			sumR = 0.0f;
 			for (i = 0; i < m_NumSamples; i++)
 			{
-				sumL = m_SamplesL[i] * m_SamplesL[i];
-				sumR = m_SamplesR[i] * m_SamplesR[i];
+				sumL += m_SamplesL[i] * m_SamplesL[i];
+				sumR += m_SamplesR[i] * m_SamplesR[i];
 			}
 			rms = Mathf.Sqrt(sumL / m_NumSamples);
 			scaleL.y = Mathf.Clamp01(rms * volume);
